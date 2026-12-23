@@ -24,7 +24,7 @@ const imageAltText = "white background";
  * Sort description that expands on your title on the Home component.
  */
 const description =
-  "I'm a DevOps & Cloud Engineer with 2 years of experience across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. I design multi-AZ VPC networks, implement serverless cost-optimization workflows, and deploy containerized SaaS applications.";
+  "I'm a DevOps & Cloud Engineer with 2 years of experience across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. I design multi-AZ VPC networks, implement serverless cost-optimization workflows, and deploy containerized SaaS applications. I also lead the AWS Student Builder Group at MUST, a 500+ member cloud community.";
 
 /**
  * List of some of skills or technologies you work on, are learning,
