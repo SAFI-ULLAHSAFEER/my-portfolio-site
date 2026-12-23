@@ -24,19 +24,19 @@ const imageAltText = "white background";
  * Sort description that expands on your title on the Home component.
  */
 const description =
-  "I'm a dedicated Computer Systems Engineering student at Mirpur University of Science and Technology. I'm driven to become a Senior DevOps Engineer, committed to optimizing systems and streamlining operations for efficient software development and deployment.";
+  "I'm a DevOps & Cloud Engineer with 2 years of experience across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. I design multi-AZ VPC networks, implement serverless cost-optimization workflows, and deploy containerized SaaS applications.";
 
 /**
  * List of some of skills or technologies you work on, are learning,
  * passionate about, or enjoy,
  */
 const skillsList = [
-  "Cloud Computing",
-  "Web development",
-  "linux",
-  "Problem Solving",
-  "Networking",
-  "Content Writing",
+  "AWS (EC2, S3, RDS, VPC, Lambda)",
+  "Terraform (IaC) & Ansible",
+  "Docker & Kubernetes",
+  "Linux & Bash",
+  "CI/CD — Jenkins & GitHub Actions",
+  "Networking & Problem Solving",
 ];
 
 /**
@@ -45,7 +45,7 @@ const skillsList = [
  * about you on a professional level.
  */
 const detailOrQuote =
-  "Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful.";
+  "Your circumstances may define where you start, but your dedication defines how far you can go.";
 
 const About = () => {
   return (

@@ -37,20 +37,20 @@ const projectList = [
     url: "https://dev.to/safi-ullah/how-to-host-a-static-website-on-s3-3421",
   },
   {
-    title: "Comprhensive Guide to Amazon Simple Storage Service (S3)",
+    title: "Comprehensive Guide to Amazon Simple Storage Service (S3)",
     description:
-      "Some Key Features of AWS S3 and types of AWS S3.What financial effects come with utilizing AWS S3?",
+      "Some Key Features of AWS S3 and types of AWS S3. What financial effects come with utilizing AWS S3?",
     url: "https://github.com/microsoft/web-dev-for-beginners",
   },
   {
-    title: "My Video About Top 3 AI  Tech influencer for Micrsoft Learn Student Ambassador program",
+    title: "My Video About Top 3 AI Tech influencers for Microsoft Learn Student Ambassador program",
     description: "In this Video I have shared my Top 3 AI tech Influencers",
     url: "https://youtu.be/fKepaLvFZgg?si=Dou0bcCu2m7iXvBX",
   },
   {
-    title: "Introduction to  Amazon Simple Storage Service (S3)",
+    title: "Introduction to Amazon Simple Storage Service (S3)",
     description:
-      " Video to explain What is AWS Simple Storage Service?.How it works?Benfits of S3.",
+      "Video to explain What is AWS Simple Storage Service? How it works? Benefits of S3.",
     url: "https://youtu.be/2IaGGMzamJU",
   },
 ];
